@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Local/Temp Files
+*.pdf
+!test.pdf  # Keep test.pdf if you want it tracked as an example, otherwise remove this line to ignore all PDFs
+.DS_Store
+Thumbs.db
